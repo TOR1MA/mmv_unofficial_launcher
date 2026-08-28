@@ -31,6 +31,7 @@ python src/main.py
 ## Usage:
 ### DLL files:
 Place your DLL files and any files required by them in the **dll** folder  
+  
 Example:
 ```
 mmv_unofficial_launcher/
@@ -41,6 +42,7 @@ mmv_unofficial_launcher/
 ```
 ### Skins Replacement:
 Create **parts** folder inside **additional_mods/active** and place your skin files here.  
+  
 Example:
 ```
 mmv_unofficial_launcher/
