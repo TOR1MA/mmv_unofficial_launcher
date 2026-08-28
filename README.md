@@ -13,7 +13,7 @@
 - [Requests](https://pypi.org/project/requests/)
 > MinGit, Git LFS, and ME3 are automatically downloaded and updated by the launcher.
 ## Installation:
-Download latest pre-built version from [Releases page](https://github.com/TOR1MA/more_map_variations_unofficial_launcher/releases/latest).
+Download latest pre-built version from [Releases page](https://github.com/TOR1MA/mmv_unofficial_launcher/releases/latest).
 ## Building:
 1. Clone the repository
 ```
