@@ -34,7 +34,7 @@ Place your DLL files and any files required by them in the **dll** folder
 Example:
 ```
 mmv_unofficial_launcher/
-├──More Map Variations Launcher.exe
+├──MMV_Unofficial_Launcher.exe
 └──dll/
     ├──VisionOfNightreign.dll  
     └──VisionOfNightreign.ini  
@@ -44,7 +44,7 @@ Create **parts** folder inside **additional_mods/active** and place your skin fi
 Example:
 ```
 mmv_unofficial_launcher/
-├──More Map Variations Launcher.exe
+├──MMV_Unofficial_Launcher.exe
 └──additional_mods/
     └──active/
         └──parts/
