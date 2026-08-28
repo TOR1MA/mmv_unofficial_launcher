@@ -30,7 +30,7 @@ python src/main.py
 ```
 ## Usage:
 ### DLL files:
-Place your DLL and any files required by them in the **dll** folder  
+Place your DLL files and any files required by them in the **dll** folder  
 Example:
 ```
 mmv_unofficial_launcher/
