@@ -35,10 +35,11 @@ Place your DLL files and any files required by them in the **dll** folder
 Example:
 ```
 mmv_unofficial_launcher/
-├──MMV_Unofficial_Launcher.exe
-└──dll/
-    ├──VisionOfNightreign.dll  
-    └──VisionOfNightreign.ini  
+└──src
+    ├──MMV_Unofficial_Launcher.exe
+    └──dll/
+        ├──VisionOfNightreign.dll  
+        └──VisionOfNightreign.ini  
 ```
 ### Skins Replacement:
 Create **parts** folder inside **additional_mods/active** and place your skin files here.  
@@ -46,12 +47,13 @@ Create **parts** folder inside **additional_mods/active** and place your skin fi
 Example:
 ```
 mmv_unofficial_launcher/
-├──MMV_Unofficial_Launcher.exe
-└──additional_mods/
-    └──active/
-        └──parts/
-            ├──bd_m_5090.partsbnd.dcx  
-            ├──lg_m_5090.partsbnd.dcx  
-            ├──am_m_5090.partsbnd.dcx  
-            └──hd_m_5090.partsbnd.dcx  
+└──src
+    ├──MMV_Unofficial_Launcher.exe
+    └──additional_mods/
+        └──active/
+            └──parts/
+                ├──bd_m_5090.partsbnd.dcx  
+                ├──lg_m_5090.partsbnd.dcx  
+                ├──am_m_5090.partsbnd.dcx  
+                └──hd_m_5090.partsbnd.dcx  
 ```
