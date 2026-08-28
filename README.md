@@ -14,7 +14,7 @@
 > MinGit, Git LFS, and ME3 are automatically downloaded and updated by the launcher.
 ## Installation:
 Download latest pre-built version from [Releases page](https://github.com/TOR1MA/mmv_unofficial_launcher/releases/latest).
-## Building:
+## Cloning:
 1. Clone the repository
 ```
 git clone https://github.com/TOR1MA/mmv_unofficial_launcher
@@ -35,11 +35,10 @@ Place your DLL files and any files required by them in the **dll** folder
 Example:
 ```
 mmv_unofficial_launcher/
-└──src
-    ├──MMV_Unofficial_Launcher.exe
-    └──dll/
-        ├──VisionOfNightreign.dll  
-        └──VisionOfNightreign.ini  
+├──MMV_Unofficial_Launcher.exe
+└──dll/
+    ├──VisionOfNightreign.dll  
+    └──VisionOfNightreign.ini  
 ```
 ### Skins Replacement:
 Create **parts** folder inside **additional_mods/active** and place your skin files here.  
@@ -47,13 +46,12 @@ Create **parts** folder inside **additional_mods/active** and place your skin fi
 Example:
 ```
 mmv_unofficial_launcher/
-└──src
-    ├──MMV_Unofficial_Launcher.exe
-    └──additional_mods/
-        └──active/
-            └──parts/
-                ├──bd_m_5090.partsbnd.dcx  
-                ├──lg_m_5090.partsbnd.dcx  
-                ├──am_m_5090.partsbnd.dcx  
-                └──hd_m_5090.partsbnd.dcx  
+├──MMV_Unofficial_Launcher.exe
+└──additional_mods/
+    └──active/
+        └──parts/
+            ├──bd_m_5090.partsbnd.dcx  
+            ├──lg_m_5090.partsbnd.dcx  
+            ├──am_m_5090.partsbnd.dcx  
+            └──hd_m_5090.partsbnd.dcx  
 ```
