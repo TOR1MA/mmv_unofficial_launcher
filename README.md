@@ -4,7 +4,7 @@
 - Fully automated MMV installation
 - Automatic installation and updates of portable versions of:
   - MinGit
-  - Git-LFS
+  - Git LFS
   - ME3
 - DLL mods support
 - Skins replacement support
@@ -12,8 +12,8 @@
 - [Python 3.12](https://www.python.org/downloads/)
 - [Requests](https://pypi.org/project/requests/)
 > MinGit, Git LFS, and ME3 are automatically downloaded and updated by the launcher.
-## Instalation:
-Download latest pre-builted version from [Releases page](github.com/TOR1MA/more_map_variations_unofficial_launcher/releases/latest)
+## Installation:
+Download latest pre-built version from [Releases page](https://github.com/TOR1MA/more_map_variations_unofficial_launcher/releases/latest).
 ## Building:
 1. Clone the repository
 ```
@@ -30,22 +30,22 @@ python src/main.py
 ```
 ## Usage:
 ### DLL files:
-Place your dll any files required by them in the **dll** folder  
+Place your DLL any files required by them in the **dll** folder  
 Example:
 ```
 mmv_unofficial_launcher/  
-└──dll  
+└──dll/
     ├──VisionOfNightreign.dll  
     └──VisionOfNightreign.ini  
 ```
 ### Skins Replacement:
-Create **parts** folder inside **additional_mods/active** and place your skin filer here.  
+Create **parts** folder inside **additional_mods/active** and place your skin files here.  
 Example:
 ```
 mmv_unofficial_launcher/  
-└──additional_mods  
-    └──active  
-        └──parts  
+└──additional_mods/
+    └──active/
+        └──parts/
             ├──bd_m_5090.partsbnd.dcx  
             ├──lg_m_5090.partsbnd.dcx  
             ├──am_m_5090.partsbnd.dcx  
