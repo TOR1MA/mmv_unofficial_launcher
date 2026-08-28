@@ -30,20 +30,24 @@ python src/main.py
 ```
 ## Usage:
 ### DLL files:
-Place your dll any files required by them in the **dll** folder
+Place your dll any files required by them in the **dll** folder  
 Example:
-mmv_unofficial_launcher/
-└──dll
-    ├──VisionOfNightreign.dll
-    └──VisionOfNightreign.ini
+```
+mmv_unofficial_launcher/  
+└──dll  
+    ├──VisionOfNightreign.dll  
+    └──VisionOfNightreign.ini  
+```
 ### Skins Replacement:
-Create **parts** folder inside **additional_mods/active** and place your skin filer here.
+Create **parts** folder inside **additional_mods/active** and place your skin filer here.  
 Example:
-mmv_unofficial_launcher/
-└──additional_mods
-    └──active
-        └──parts
-            ├──bd_m_5090.partsbnd.dcx
-            ├──lg_m_5090.partsbnd.dcx
-            ├──am_m_5090.partsbnd.dcx
-            └──hd_m_5090.partsbnd.dcx
+```
+mmv_unofficial_launcher/  
+└──additional_mods  
+    └──active  
+        └──parts  
+            ├──bd_m_5090.partsbnd.dcx  
+            ├──lg_m_5090.partsbnd.dcx  
+            ├──am_m_5090.partsbnd.dcx  
+            └──hd_m_5090.partsbnd.dcx  
+```
